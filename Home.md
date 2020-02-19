@@ -8,6 +8,7 @@ Accessing the URDF file with the following path:
 
 For the links, lines 967-982 in baxter_base.urdf.xacro:
 
+```
 <link name="left_hand_camera">
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
@@ -24,11 +25,15 @@ For the links, lines 967-982 in baxter_base.urdf.xacro:
       <inertia ixx="1e-08" ixy="0" ixz="0" iyy="1e-08" iyz="0" izz="1e-08"/>
     </inertial>
  </link>
+```
+
 
 For the joints, lines 1107-1111 in baxter_base.urdf.xacro:
 
-`<joint name="left_hand_camera" type="fixed">
+```
+<joint name="left_hand_camera" type="fixed">
     <origin rpy="0 0 -1.57079633" xyz="0.03825 0.012 0.015355"/>
     <parent link="left_hand"/>
     <child link="left_hand_camera"/>
-  </joint>`
+  </joint>
+```
